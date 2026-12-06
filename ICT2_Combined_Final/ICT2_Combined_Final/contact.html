@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+   <header class="site-header">
+        <a class="brand" href="benny.html">BENNY'S <span>AUTO GARAGE</span></a>
+        <nav aria-label="Main navigation">
+            <div class="links"></div>
+            <a href="benny.html">Home</a>
+            <a href="cars.html">Our Cars</a>
+            <a href="index.html">Best Selling Car</a>
+            <a href="about.html">About Us</a>
+            <a class="active-link" href="contact.html" aria-current="page">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <p class="eyebrow">WE ARE HERE TO HELP</p>
+            <h1>Contact <span>Us</span></h1>
+            <p>Ask a question about our cars or get in touch with the showroom team.</p>
+        </section>
+
+        <section class="contact-layout">
+            <div class="contact-information">
+                <p class="eyebrow">SHOWROOM CONTACT</p>
+                <h2>Talk with our team</h2>
+                <p class="contact-description">
+                    The contact details below are for Benny's Auto Garage (Mega Motor Company).
+                </p>
+
+                <div class="contact-card">
+                    <span class="contact-label">Phone</span>
+                    <a href="tel:+92 3157854650">+92 3157854650</a>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-label">Address</span>
+                    <p>9th Floor, CS Buliding, Near FAST CFD campus, Faisalabad, Pakistan</p>
+                </div>
+                <div class="contact-card">
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:work123@gmail.com">work123@gmail.com</a>
+                </div>
+                <div class="social-section">
+                    <h3>Follow Benny's Auto Garage</h3>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/groups/PakWheelsOfficial/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        <a href="https://www.instagram.com/pakwheels/?hl=en" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="query-panel" id="query">
+                <p class="eyebrow">SEND A MESSAGE</p>
+                <h2>Have a question?</h2>
+                <p class="form-intro">Fill in the boxes and your email app will open with your message.</p>
+
+                <form action="mailto:work123@gmail.com" method="post" enctype="text/plain">
+                    <label for="name">Your name</label>
+                    <input id="name" name="Name" type="text" placeholder="Enter your name" required>
+
+                    <label for="email">Email address</label>
+                    <input id="email" name="Email" type="email" placeholder="youremail@example.com" required>
+
+                    <label for="phone">Phone number</label>
+                    <input id="phone" name="Phone" type="tel" placeholder="+92">
+
+                    <label for="message">Your question or comment</label>
+                    <textarea id="message" name="Message" rows="5" placeholder="Write your message here..." required></textarea>
+                    <button type="submit">Send Query</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Benny's Auto Garage</p>
+        <a href="index.html">Back to featured car</a>
+    </footer>
+</body>
+</html>
