@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 50px;
+    background-color: black;
+    color: white;
+}
+nav h2{
+color: #19c5e8;
+font-size: 25px;
+}
+nav a{
+    color: white;
+    margin-left: 25px;
+    font-size: 16px;
+}
+nav a:hover{
+    color: #19c5e8;
+}
+.home{
+    height: 85vh;
+    background-image: url("civic\ 4.jpg");
+    background-color: rgba(0, 0, 0, 0.7);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+.home h1{
+    color: #19c5e8;
+    font-size: 55px;
+    margin-bottom:15px;
+}
+.home h3{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.home p{
+    font-size: 18px;
+    max-width: 650px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    font-weight: bold;
+    font-weight: 800;
+    text-shadow: 2px 2px 4px black;
+}
+.history{
+    display: inline-block;
+    background-color: #19c5e8;
+    color: black;
+    padding: 13px 25px;
+    border-radius: 5px;
+    margin-top: 120px;
+}
+.history.hover{
+    background-color: white;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
